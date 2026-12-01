@@ -1,0 +1,20 @@
+# Chiavi e configurazioni locali (le chiavi API non vanno mai nel repository)
+.env
+.env.*
+chiavi*
+*.key
+
+# Configurazione locale dell'IDE
+.idea/
+
+# Notebook e Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# File temporanei
+*.log
+.DS_Store
+Thumbs.db
