@@ -103,3 +103,7 @@ Esempi di output sono nelle uscite del notebook e nelle figure della [relazione]
   non aggiornate. Il report di accuratezza lo scrive il modello stesso e non sostituisce una verifica.
 - Il modello è indicato nella cella `llm = ChatGoogleGenerativeAI(model="gemini-2.0-flash")`: se non è più
   disponibile, cambia il nome con un modello Gemini attuale.
+
+## Licenza
+
+Codice e documenti sono rilasciati con licenza MIT: vedi [LICENSE](LICENSE).
