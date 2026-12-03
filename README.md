@@ -11,8 +11,8 @@ a.a. 2024/2025. La relazione del lavoro è in [docs/Relazione_Mini_Project_1.pdf
 
 ## Autori
 
-- Alessio Tornabene
-- Davide Caputo
+- [Alessio Tornabene](https://github.com/alessio1996A)
+- [Davide Caputo](https://github.com/davidecaputo1)
 - Vito Marco Marletta
 
 ## Obiettivo
