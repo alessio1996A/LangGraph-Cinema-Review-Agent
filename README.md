@@ -13,7 +13,7 @@ a.a. 2024/2025. La relazione del lavoro è in [docs/Relazione_Mini_Project_1.pdf
 
 - [Alessio Tornabene](https://github.com/alessio1996A)
 - [Davide Caputo](https://github.com/davidecaputo1)
-- Vito Marco Marletta
+- [Vito Marco Marletta](https://github.com/ClosingChain)
 
 ## Obiettivo
 
